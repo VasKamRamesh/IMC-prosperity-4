@@ -1,0 +1,5 @@
+typer==0.24.1
+ipython==8.39.0
+tqdm==4.67.3
+jsonpickle==4.1.1
+orjson==3.11.7
